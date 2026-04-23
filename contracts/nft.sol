@@ -54,7 +54,7 @@ contract unlockGate is Initializable, ERC1155Upgradeable, OwnableUpgradeable, UU
         return string(abi.encodePacked(baseURI, Strings.toString(tokenId)));
     }
 
-    // ── Visit Tracking ────────────────────────────────────
+
 
     function recordVisit(uint256 tokenId) external {
         require(balanceOf(msg.sender, tokenId) > 0, "Must own this token");
